@@ -1,0 +1,3 @@
+- 이름: 조윤상
+- 역할: Web FullStack developer
+- 소개: 웹 풀스택 개발자:wq
